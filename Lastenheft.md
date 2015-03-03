@@ -12,14 +12,23 @@ Momentan existiert keine Inventarisierung des Rechenzentrums.
 ## Beschreibung von Schnittstellen
 # Produktdetails
 ## Funktionale Anforderungen
-* Inventarisierung der gesamten Hard- und Software des Rechenzentrums, z.B.:
-** 
+* Inventarisierung der gesamten Hard- und Software des Rechenzentrums (Server, Switche, Router, Firewalls, Appliances, VMWare, SAN, etc.)
+* weitestgehende Automatisierung bei der Datenerhebung, Mindestmaß an manuellen Angaben (z.B. Lieferdatum, Support-Laufzeit, etc.)
+* Erfassung der Blade-Enclosures, Server-Schränke, RZ-Räume
+* Such-Funktion z.B. nach den installierten Versionen einer bestimmten Software, um bei Bugs in der Software evaluieren zu können, welcher Server betroffen ist. Alle Datenbestände sollen durchsuchbar sein.
+* Reporting-Funktionalität: Jeder Benutzer soll selbständig dazu in der Lage sein, von ihm benötigte Reports zusammen zu stellen und diese per PDF, XLS, CSV oder JSON exportieren oder per Email versenden zu können. Dies soll auch mit Hilfe eines Schedulers möglich sein, z.B. "Sende mir Drei Monate vor Ablauf der Garantie einen Report, in dem alle Server aufgeführt sind, deren Garantie ausläuft."
+* Verknüpfung der vorhandenen Informationen in einer Ansicht, z.B. Welcher Server steckt in welchem Enclosure, in welchem Schrank, in welchem RZ-Raum, welches SAN ist angeschlossen und an welchem Switch befindet sich der Server? Welche Server sind am Switch XYZ angeschlossen? Welche Gastsysteme laufen aktuell auf dem VMWare-Host XYZ? Diese Views sollen frei definierbar durch den Anwender sein.
 
-## Nichtfunktionale Anforderungen (Leistungen, Daten)
+## Nichtfunktionale Anforderungen
+* Durch ein responsives Design soll es möglich sein, von allen Devices auf das Inventarisierungssystem zugreifen zu können.
+* Bei der Erstellung des Systems ist sehr auf die Sicherheit nach aktuellem Kenntnisstand zum Zeitpunkt der Implementierung des Systems zu achten, da das System später Daten enhalten wird, die für einen potentiellen Angreifer von Interesse sein würden.
+* Das System soll zukunftssicher sein, d.h. modular und generisch aufgebaut sein. Zukünftige Anfoderungen sollen per Modul nachgerüstet werden können.
 ## Technische Grundlagen
 # Qualitätsanforderungen
 # Betrieb
-# Projektorganisation
-# Zeitliche Vorgaben und Deadlines
+
+Der Betrieb wird durch das Infrastruktur-Team des Rechenzentrum sichergestellt und wird vom Auftraggeber gestellt.
+
+
 
 
