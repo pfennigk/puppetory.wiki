@@ -4,7 +4,7 @@ In einem professionellen Rechnezentrumsbetrieb ist es heutzutage unerlässlich, 
 
 # Produkteinsatz
 
-* Hier kommen die Angaben aus dem VS-ONLINE-Schreibblock rein
+> Hier kommen die Angaben aus dem VS-ONLINE-Schreibblock rein
 
 # Produktdetails
 
