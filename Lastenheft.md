@@ -23,6 +23,7 @@ Momentan existiert keine Inventarisierung des Rechenzentrums.
 * Durch ein responsives Design soll es möglich sein, von allen Devices auf das Inventarisierungssystem zugreifen zu können.
 * Bei der Erstellung des Systems ist sehr auf die Sicherheit nach aktuellem Kenntnisstand zum Zeitpunkt der Implementierung des Systems zu achten, da das System später Daten enhalten wird, die für einen potentiellen Angreifer von Interesse sein würden.
 * Das System soll zukunftssicher sein, d.h. modular und generisch aufgebaut sein. Zukünftige Anfoderungen sollen per Modul nachgerüstet werden können.
+
 ## Technische Grundlagen
 # Qualitätsanforderungen
 # Betrieb
