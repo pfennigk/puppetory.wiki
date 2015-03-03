@@ -2,15 +2,12 @@
 
 In einem professionellen Rechnezentrumsbetrieb ist es heutzutage unerlässlich, einen genauen Überlick über die eingesetzte Hard- und Software zu haben, um z.B. aktuelle Anforderungen durch die IT-Compliance und IT-Governance eines Unternehmens erfüllen zu können. Dabei sind zum einem unterschiedliche Hardware sowie Betriebssysteme und Software als auch Metainformationen wie z.B. Lieferdatum, Ablauf der Garantie usw. zu berücksichtigen. Zur Senkung des Fehlerquotienten bei der Erfassung der Daten wird hierbei auf eine manuelle Eingabe der Daten verzichtet, d.h. die benötigten Daten werden automatisiert erfasst. Dazu werden auf den zu inventarisierenden Systemen Agenten installiert die zum einen das System scannen als auch die dort hinterlegten Metainformationen (wie oben beschrieben) zusätzlich erfassen. Die gesammelten Informationen werden verschlüsselt an einen Inventarisierungsserver übertragen. Über ein Front-End ist es nun möglich, Fragen wie z.B."wieviele SuSe Lizenzen sind im Einsatz?" oder "Wie ist der Patchstand der Windows 2012 Server?" auf Basis der gesammelten Daten zu beantworten.
 
-# Produktübersicht/Einsatz
-## Beschreibung des Ist-Zustands
+# Produkteinsatz
 
-Momentan existiert keine Inventarisierung des Rechenzentrums.
+* Hier kommen die Angaben aus dem VS-ONLINE-Schreibblock rein
 
-## Beschreibung des Soll-Konzepts
-
-## Beschreibung von Schnittstellen
 # Produktdetails
+
 ## Funktionale Anforderungen
 * Inventarisierung der gesamten Hard- und Software des Rechenzentrums (Server, Switche, Router, Firewalls, Appliances, VMWare, SAN, etc.)
 * weitestgehende Automatisierung bei der Datenerhebung, Mindestmaß an manuellen Angaben (z.B. Lieferdatum, Support-Laufzeit, etc.)
@@ -23,10 +20,19 @@ Momentan existiert keine Inventarisierung des Rechenzentrums.
 * Durch ein responsives Design soll es möglich sein, von allen Devices auf das Inventarisierungssystem zugreifen zu können.
 * Bei der Erstellung des Systems ist sehr auf die Sicherheit nach aktuellem Kenntnisstand zum Zeitpunkt der Implementierung des Systems zu achten, da das System später Daten enhalten wird, die für einen potentiellen Angreifer von Interesse sein würden.
 * Das System soll zukunftssicher sein, d.h. modular und generisch aufgebaut sein. Zukünftige Anfoderungen sollen per Modul nachgerüstet werden können.
+* Es soll eine Web-Schnittstelle vorhanden sein, die die gesamte Funktionalität des Web-Frontends zur Verfügung stellt. Dies soll den Automatisierungsgrad des gesamten Rechenzentrums erhöhen.
 
 ## Technische Grundlagen
-# Qualitätsanforderungen
+Das System soll den folgenden technische Grundlagen entsprechen:
+* Das Configmanagement-Tool puppet bzw. dessen Erweiterung facter ist als Grundlage für die Server-Inventarisierung zu verwenden
+* Die Übertragung der Inventarisierungsdaten soll verschlüsselt zum Server erfolgen (SSL)
+* Bei dem Frontend, über das die Benutzer später zugreifen werden, handelt es sich um Webfrontend (browserbasierter Zugriff), ein FAT-Client ist aufgrund der Heterogenität der Client-Systeme der Benutzer nicht gewünscht.
 
+
+# Qualitätsanforderungen
+* Das System soll einen sehr hohen Automatisierungsgrad aufweisen
+* Die zuverlässige Funktionalität ist durch entsprechende Testreihen sicherzustellen
+* Usability soll sich weitgehend selbst erschliessen, Schulungen sollten nicht notwendig sein
 
 
 
