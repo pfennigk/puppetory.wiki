@@ -26,9 +26,6 @@ Momentan existiert keine Inventarisierung des Rechenzentrums.
 
 ## Technische Grundlagen
 # Qualitätsanforderungen
-# Betrieb
-
-Der Betrieb wird durch das Infrastruktur-Team des Rechenzentrum sichergestellt und wird vom Auftraggeber gestellt.
 
 
 
